@@ -1,6 +1,9 @@
 {
   "name": "Digital Estate Help",
   "short_name": "Digital Estate Help",
+  "description": "Practical, confidential help with digital estates for bereaved families, executors and professional advisers.",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
     {
       "src": "images/android-chrome-192x192.png",
